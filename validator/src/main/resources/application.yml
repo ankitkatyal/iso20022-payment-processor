@@ -1,0 +1,30 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: validator
+  kafka:
+    bootstrap-servers: ${SPRING_KAFKA_BOOTSTRAP_SERVERS:localhost:9092}
+    consumer:
+      group-id: validator-group
+      key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+      value-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+      auto-offset-reset: earliest
+    producer:
+      key-serializer: org.apache.kafka.common.serialization.StringSerializer
+      value-serializer: org.apache.kafka.common.serialization.StringSerializer
+
+payments:
+  topics:
+    raw-payments: raw-payments
+    validated-payments: validated-payments
+    payments-dlq: payments-dlq
+  validator:
+    xsd-path: classpath:xsd/pacs.008.001.08.xsd
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,prometheus,metrics
