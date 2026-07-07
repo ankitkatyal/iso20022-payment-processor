@@ -13,7 +13,7 @@ spring:
 
 payments:
   topics:
-    raw-payments: raw-payments
+    raw-payments: payments.pacs008.raw
   producer:
     emit-interval-ms: 5000
 

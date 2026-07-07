@@ -19,8 +19,8 @@ schema.registry.url: ${SCHEMA_REGISTRY_URL:http://localhost:8081}
 
 payments:
   topics:
-    validated-payments: validated-payments
-    canonical-payments: canonical-payments
+    validated-payments: payments.pacs008.validated
+    canonical-payments: payments.pacs008.canonical
 
 management:
   endpoints:

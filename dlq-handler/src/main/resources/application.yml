@@ -17,7 +17,7 @@ spring:
 
 payments:
   topics:
-    payments-dlq: payments-dlq
+    payments-dlq: payments.pacs008.dlq
 
 resilience4j:
   retry:

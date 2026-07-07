@@ -17,9 +17,9 @@ spring:
 
 payments:
   topics:
-    raw-payments: raw-payments
-    validated-payments: validated-payments
-    payments-dlq: payments-dlq
+    raw-payments: payments.pacs008.raw
+    validated-payments: payments.pacs008.validated
+    payments-dlq: payments.pacs008.dlq
   validator:
     xsd-path: classpath:xsd/pacs.008.001.08.xsd
 
