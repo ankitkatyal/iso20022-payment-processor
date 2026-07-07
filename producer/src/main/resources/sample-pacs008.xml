@@ -23,7 +23,7 @@
             <IntrBkSttlmDt>2026-07-01</IntrBkSttlmDt>
             <ChrgBr>SHAR</ChrgBr>
             <Dbtr>
-                <Nm>Ankit Katyal</Nm>
+                <Nm>James Whitfield</Nm>
                 <PstlAdr>
                     <Ctry>GB</Ctry>
                     <AdrLine>221B Baker Street</AdrLine>
@@ -48,10 +48,10 @@
                 </FinInstnId>
             </CdtrAgt>
             <Cdtr>
-                <Nm>Shruti Katyal</Nm>
+                <Nm>Olivia Bennett</Nm>
                 <PstlAdr>
                     <Ctry>GB</Ctry>
-                    <AdrLine>10 Downing Street</AdrLine>
+                    <AdrLine>48 Kingsway</AdrLine>
                     <AdrLine>London</AdrLine>
                 </PstlAdr>
             </Cdtr>
